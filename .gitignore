@@ -1,0 +1,5 @@
+.deprecated/
+.venv/
+.notebooks/
+outputs/
+__pycache__/

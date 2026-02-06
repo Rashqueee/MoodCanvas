@@ -1,0 +1,37 @@
+{
+  "joy": [
+    "bright colors",
+    "warm lighting",
+    "soft shadows",
+    "vibrant atmosphere",
+    "natural daylight"
+  ],
+  "sadness": [
+    "desaturated colors",
+    "low light",
+    "empty space",
+    "cool tones",
+    "soft rain"
+  ],
+  "anger": [
+    "high contrast",
+    "dark red tones",
+    "harsh lighting",
+    "sharp shapes",
+    "intense atmosphere"
+  ],
+  "fear": [
+    "low-key lighting",
+    "deep shadows",
+    "foggy atmosphere",
+    "distorted perspective",
+    "dark tones"
+  ],
+  "calm": [
+    "soft pastel colors",
+    "balanced composition",
+    "gentle lighting",
+    "minimal detail",
+    "peaceful atmosphere"
+  ]
+}
