@@ -1,5 +1,7 @@
 # Mood Canvas — Emotion-Controlled Text-to-Image Generation
 
+![Cover](cover.png)
+
 **Mood Canvas** is an Emotion-Controlled Text-To-Image Generation application that allows users to generate images from text prompts with explicit emotion control. This project combines **Computer Vision** (image generation with stable diffusion) and **NLP** (emotion-guided prompting and CLIP-based evaluation).
 
 ## 📋 Project Overview
